@@ -2,7 +2,7 @@
 
 A clean, minimal Attorney Online 2 server written in C3.
 
-## Goals
+## Server Philosophy.
 
 - **Simple**: No magic numbers, no unnecessary abstractions. Read the code and understand it.
 - **Fast**: Built for speed with configurable rate limits and DDoS resilience.
