@@ -26,7 +26,7 @@ Note: This is just if you want to run a config file that's not in the default di
 
 ## Configuration
 
-All config lives in `config/`:
+All config options lives in `config/`:
 
 | File | Purpose |
 |------|---------|
