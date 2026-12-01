@@ -92,7 +92,7 @@ No compiling, no config files (unless the plugin needs one), no source code. Eve
 
 **For developers -- plugins first, core commits welcome:**
 
-We welcome contributions to Whisker's core -- bug fixes, performance improvements, protocol support, and documentation always have a home here. But if you're building a **new feature**, we strongly recommend shipping it as a plugin:
+We welcome contributions to Whisker's core -- bug fixes, performance improvements, protocol support, and documentation always have a home here. But if you're building a **new feature**, we strongly recommend shipping it as a plugin.
 
 - **Your work stays compatible.** A plugin built against the Plugin API works with every Whisker server. A feature buried in a fork only helps the people running that specific fork. When that fork gets abandoned (and forks always get abandoned), your work disappears with it.
 - **Server operators get to choose.** Not every server wants every feature. Plugins let operators pick exactly what they need. A core commit forces a feature on everyone whether they want it or not.
